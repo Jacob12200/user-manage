@@ -1,0 +1,37 @@
+<users>
+    <user>
+        <id>E1001</id>
+        <name>Sarah Jenkins</name>
+        <title>CEO</title>
+        <email>sarah.jenkins@example.com</email>
+        <manager_id></manager_id>
+    </user>
+    <user>
+        <id>E1002</id>
+        <name>Mark Smith</name>
+        <title>VP of Engineering</title>
+        <email>mark.smith@example.com</email>
+        <manager_id>E1001</manager_id>
+    </user>
+    <user>
+        <id>E1003</id>
+        <name>Jane Doe</name>
+        <title>Lead Developer</title>
+        <email>jane.doe@example.com</email>
+        <manager_id>E1002</manager_id>
+    </user>
+    <user>
+        <id>E1004</id>
+        <name>Tom Brown</name>
+        <title>Junior Developer</title>
+        <email>tom.brown@example.com</email>
+        <manager_id>E1003</manager_id>
+    </user>
+    <user>
+        <id>E1005</id>
+        <name>Li Wang</name>
+        <title>Product Manager</title>
+        <email>li.wang@example.com</email>
+        <manager_id>E1001</manager_id>
+    </user>
+</users>
